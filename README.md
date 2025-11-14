@@ -12,7 +12,7 @@ Este ebook é um exemplo de colaboração criativa homem-máquina. O processo de
 
 O resultado é um guia prático onde a direção humana definiu os objetivos, e a IA serviu como uma poderosa ferramenta de execução criativa e técnica.
 
-[Clique aqui para ler] (https://github.com/Sostenes-Maciel/ebook-Level-up-com-arduino/blob/main/Ebook/Ebook%20-%20Projeto%20DIO.pdf)
+[Clique aqui para ler](https://github.com/Sostenes-Maciel/ebook-Level-up-com-arduino/blob/main/Ebook/Ebook%20-%20Projeto%20DIO.pdf)
 
 
 # Prompts do Ebook: "Level Up com Arduino"
